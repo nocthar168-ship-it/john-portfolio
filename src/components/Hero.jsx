@@ -76,7 +76,7 @@ export default function Hero() {
     },
     {
       label: copy.hero.email,
-      href: 'mailto:hello@john.dev',
+      href: 'mailto:nocthar168@gmail.com',
       Icon: Mail,
     },
   ];

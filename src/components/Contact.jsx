@@ -13,7 +13,7 @@ import {
 } from './Icons';
 import { useLanguage } from '../i18n/LanguageContext';
 
-const EMAIL = 'hello@john.dev';
+const EMAIL = 'nocthar168@gmail.com';
 
 const SOCIAL_META = [
   {

@@ -4,7 +4,7 @@
 
 A bilingual **English / ខ្មែរ** developer portfolio built with **React 19**, **Vite**, and **Tailwind CSS 4**. It has a live anime video backdrop, a local MP3 soundtrack player, Khmer typography and gold kbach ornamentation, falling sakura petals, scroll reveals, and tilt cards.
 
-> Replace the placeholder name/email if needed. The contact email is currently `hello@john.dev`. Your TikTok, Facebook, and Telegram links are connected.
+> The contact email is **nocthar168@gmail.com**. Your TikTok, Facebook, and Telegram links are connected.
 
 ## Run locally
 
@@ -94,8 +94,8 @@ src/
 ### Name and email
 
 - `John` appears in the hero, title/meta, header/footer, and translations.
-- `hello@john.dev` is used in `src/components/Hero.jsx`, `src/components/Contact.jsx`, and the Gmail compose link.
-- I cannot create a Google account for you. Replace the email with your real Gmail address once you have it. The **Gmail** card opens Gmail compose using the address in `Contact.jsx`.
+- `nocthar168@gmail.com` is used in `src/components/Hero.jsx`, `src/components/Contact.jsx`, and the Gmail compose link.
+- The **Gmail** contact card opens Gmail compose with that address.
 
 ### Social links
 
