@@ -38,7 +38,7 @@ The browser language is used on the first visit (`km` → Khmer, otherwise Engli
 
 ## Deploy to Vercel
 
-This project is already configured for Vercel via `vercel.json`.
+This project is already configured for Vercel via `vercel.json`, and the GitHub `main` branch is connected for automatic production deployments. Pushing to `main` triggers a new production deploy.
 
 ### Option A — with your account
 
